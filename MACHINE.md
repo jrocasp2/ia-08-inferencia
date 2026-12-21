@@ -61,3 +61,12 @@
 - Model: 1.10 GB. Docker Engine packages: ~0.5 GB. `llama.cpp:server` amd64 image: ~316 MB compressed, ~1 GB uncompressed.
 - Total additional disk needed: ~2.5–3 GB, which fits in the 19 GB free.
 - Port check: 8000 is currently free (`ss -tlnp`).
+
+## Deployed
+
+- Date: 2026-12-21
+- Engine: llama.cpp 1.2.0-dev (build 13559, commit 6a72ead81), official Docker image `ghcr.io/ggml-org/llama.cpp:server` pinned to `sha256:2819eb6e66a3748779389ee00ad9fa3b70671db6f066fa259931b732b5e72c10`
+- Model: `LiquidAI/LFM3-1.7B-GGUF`
+- Port: 8000
+- API key required: no
+- Test throughput: 14.97 tokens/s (61 tokens in 4007.34 ms)
